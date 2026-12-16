@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapil Shopping Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Kapil<span>Store</span></div>
+
+        <input type="text" id="search" placeholder="Search products...">
+
+        <button class="cart-btn" onclick="showCart()">
+            🛒 Cart (<span id="cart-count">0</span>)
+        </button>
+    </header>
+
+    <nav>
+        <a href="#">All</a>
+        <a href="#products">Electronics</a>
+        <a href="#products">Fashion</a>
+        <a href="#products">Home</a>
+        <a href="#products">Accessories</a>
+    </nav>
+
+    <section class="banner">
+        <h1>MEGA SHOPPING SALE</h1>
+        <h2>25% OFF ON EVERY PRODUCT!</h2>
+        <p>Grab your favorite products at amazing prices.</p>
+        <a href="#products" class="shop-btn">Shop Now</a>
+    </section>
+
+    <main>
+        <h2 class="section-title">Today's Best Deals</h2>
+        <div id="products" class="product-container"></div>
+    </main>
+
+    
+<section class="cart-section" id="cart-section">
+    <h2>🛒 Your Shopping Cart</h2>
+
+    <div id="cart-items"></div>
+
+    <h3 id="cart-total">Total: Rs. 0</h3>
+
+    <button onclick="checkout()" class="checkout-btn">
+        Place Order
+    </button>
+
+    <div id="success-message" class="success-message">
+    </div>
+</section>
+
+
+    <footer>
+        <p>© 2026 KapilStore | All Rights Reserved</p>
+        <p>Enjoy 25% discount on all products!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
